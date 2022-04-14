@@ -20,4 +20,5 @@ e.g. leftMargin is disabled by default and we want to add it only sometimes then
 `<StyledColumn leftMargin />`
 
 so we don't have to use prop={true} (also prop={false} because it's the default) at all. It's the way how to simplify codebase and make it more readable.\
-Use only when conditional rendering needed.
+Use only when conditional rendering needed.\
+e.g.: prop={state ? true : false}
