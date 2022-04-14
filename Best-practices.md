@@ -11,7 +11,7 @@ Readability is one of the most important concepts so we don't have to use commen
 **handling boolean props in components**\
 I found convenient NOT to use prop={true}\
 - If the default is positive, use opposite as a prop:\
-e.g.: default is enabled then prop default is disabled = false\
+e.g.: default is enabled then prop will be default is disabled = false\
 then you add prop to component only when you need to disable only as prop name:\
 `<Button disabled />`
 
