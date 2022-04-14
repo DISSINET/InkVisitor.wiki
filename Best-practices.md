@@ -8,7 +8,7 @@
 
 Readability is one of the most important concepts so we don't have to use comments and it's easier to develop and fix things.
 
-**handling boolean props in components**\
+**Handling boolean props in components**\
 I found convenient NOT to use prop={true}
 - If the default is positive, use opposite as a prop:\
 e.g.: default is enabled then prop will be default is disabled = false\
