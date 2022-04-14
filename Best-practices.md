@@ -8,20 +8,15 @@
 
 Readability is one of the most important concepts so we don't have to use comments and it's easier to develop and fix things.
 
-**handling boolean props in components**
-
-I found convenient NOT to use prop={true}
-- If the default is positive, use opposite as a prop:
-
-e.g.: default is enabled then prop default is disabled = false
-then you add prop to component only when you need to disable only as prop name:
-
+**handling boolean props in components**\
+I found convenient NOT to use prop={true}\
+- If the default is positive, use opposite as a prop:\
+e.g.: default is enabled then prop default is disabled = false\
+then you add prop to component only when you need to disable only as prop name:\
 `<Button disabled />`
 
-- If the default is negative (we don't want inverted or leftMargin by default) use the logic as it is
-
-e.g. leftMargin is disabled by default and we want to add it only sometimes then prop is leftMargin = false
-
-`<StyledColumn leftMargin />`
+- If the default is negative (we don't want inverted or leftMargin by default) use the logic as it is\
+e.g. leftMargin is disabled by default and we want to add it only sometimes then prop is leftMargin = false\
+`<StyledColumn leftMargin />`\
 
 so we don't have to use prop={true} at all. It's the way how to simplify codebase and make it more readable.
