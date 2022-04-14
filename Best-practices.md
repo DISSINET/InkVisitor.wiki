@@ -6,13 +6,13 @@
 
 ## Code style
 
-handling boolean props in components
-If the default is, use opposite as a prop:
+**handling boolean props in components**
+- If the default is, use opposite as a prop:
 e.g.: default is enabled then prop is disabled = false
 then you add prop to component only when you need to disable only as prop name:
 <Button disabled />
 
-If the default is negative
+- If the default is negative
 e.g. leftMargin is disabled by default and we want to add it only sometimes then prop is leftMargin = false
 <StyledColumn leftMargin />
 
