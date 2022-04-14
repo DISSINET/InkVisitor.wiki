@@ -6,7 +6,7 @@
 
 ## Code style
 
-Readability is one of the most important concepts so we don't have to use comments and it's easier to develop or fix things.
+Readability is one of the most important concepts so we don't have to use comments and it's easier to develop and fix things.
 
 **handling boolean props in components**
 I found convenient NOT to use prop={true}
