@@ -8,7 +8,7 @@
 
 Readability is one of the most important concepts so we don't have to use comments and it's easier to develop and fix things.
 
-**Handling boolean props in components**\
+###Handling boolean props in components
 I found convenient NOT to use prop={true}
 - If the default is positive, use opposite as a prop:\
 e.g.: default is enabled then prop will be default is disabled = false\
@@ -22,3 +22,9 @@ e.g. leftMargin is disabled by default and we want to add it only sometimes then
 so we don't have to use prop={true} (also prop={false} because it's the default) at all. It's the way how to simplify codebase and make it more readable.\
 Use only when conditional rendering needed.\
 e.g.: prop={state ? true : false}
+
+### Cleaning imports
+
+Don't forget to clear imports after your work!
+shortcut: `alt+shift+O`
+
