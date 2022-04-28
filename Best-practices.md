@@ -25,6 +25,6 @@ e.g.: prop={state ? true : false}
 
 ### Cleaning imports and loggers
 
-Don't forget to clean up imports and loggers after your work!
-clean up unused and sort imports shortcut: `alt+shift+O`
+Don't forget to clean up imports and loggers after your work!\
+Clean up unused and sort imports shortcut: `alt+shift+O`
 
