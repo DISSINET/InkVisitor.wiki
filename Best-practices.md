@@ -17,7 +17,7 @@ then you add prop to component only when you need to disable only as prop name:\
 
 - If the default is negative (we don't want inverted or leftMargin by default) use the logic as it is\
 e.g. leftMargin is disabled by default and we want to add it only sometimes then prop is leftMargin = false\
-- Usage in component:\
+Usage in component:\
 `<StyledColumn leftMargin />`
 
 so we don't have to use prop={true} (also prop={false} because it's the default) at all. It's the way how to simplify codebase and make it more readable.\
