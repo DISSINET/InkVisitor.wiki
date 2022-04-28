@@ -23,8 +23,8 @@ so we don't have to use prop={true} (also prop={false} because it's the default)
 Use only when conditional rendering needed.\
 e.g.: prop={state ? true : false}
 
-### Cleaning imports
+### Cleaning imports and loggers
 
-Don't forget to clear imports after your work!
-shortcut: `alt+shift+O`
+Don't forget to clean up imports and loggers after your work!
+clean up unused and sort imports shortcut: `alt+shift+O`
 
