@@ -23,6 +23,11 @@ so we don't have to use prop={true} (also prop={false} because it's the default)
 Use only when conditional rendering needed.\
 e.g.: prop={state ? true : false}
 
+### Rendering components outside of main render function
+
+- All functions for rendering must be wrapped to useCallback with particular dependencies! 
+Otherwise it re-renders on every props from parent change
+
 ### Cleaning imports and loggers
 
 Don't forget to clean up imports and loggers after your work!\
