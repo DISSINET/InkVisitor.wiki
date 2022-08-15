@@ -6,7 +6,7 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 - [White paper](https://docs.google.com/document/d/1cqr-kIF_W6voea7RHjf1vFv-BRKRdcFIiqDLLfjK7BE/edit#heading=h.5tgjeuq4fllf)
 - [Data model diagram](https://app.diagrams.net/#G1bKvqEKr6JzPWryVg-vYudQy_4KvuzHS9)
 
-# Road Map
+# Roadmap
 
 "Pure" Entity Relations
 * [x] models in shared/types/relations.ts
