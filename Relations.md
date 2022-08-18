@@ -26,7 +26,7 @@ This page summarizes the work and discussions on Semantic Relations from the tec
   attributes: [],
 ```
 
-**examples
+**examples**
 ```
 [
   {type: RelationType.Superclass, entityIds: ["pug", "dog"]},
