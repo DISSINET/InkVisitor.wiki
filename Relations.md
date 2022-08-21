@@ -254,7 +254,7 @@ This page summarizes the work and discussions on Semantic Relations from the tec
   multiple: true,
   cloudType: true,
   treeType: false,
-  attributes: [Logic, Certainty],
+  attributes: [Certainty],
 ```
 
 **example**
@@ -264,6 +264,55 @@ This page summarizes the work and discussions on Semantic Relations from the tec
   {type: RelationType.Identification, entityIds: ["David from text 1", "David from text 14"], certainty: [Certainty.AlmostCertain]},
   {type: RelationType.Identification, entityIds: ["David from text 2", "Batman"], certainty: [Certainty.Possible]},
   {type: RelationType.Identification, entityIds: ["Batman", "Spiderman"], certainty: [Certainty.False]},
+]
+```
+
+## III-12 Holonym
+
+> Holonymy is part -> whole relation. It is needed e.g. to study places (real-life example on gates of a religious house in [this article](https://docs.google.com/document/d/1yQl3y9PBqPF9xOhyiwFkxebxPh9eL-4XjiehDy-o6zU/edit#)): e.g. an interrogation happens at the gate of a religious house. Here, of course, it is not enough to know that this happened at a C gate; we also need to maintain the relation to the C "religious house" (i.e. we need to know that this L gate was a gate of a religious house). This relation if of course is not one of superclass: the C "gate of a religious house" is not an instance of a religious house (hypernymy aka superclass), but a part of one (holonymy).
+> Solution: this Location "gate of Sant'Eustorgio convent in Milan" has the class C "gate of a religious house", and this C "gate of a religious house" has the holonym C religious house.
+
+
+**rules**
+```
+  allowedEntitiesPattern: [[EntityClass.Concept, EntityClass.Concept]], // any combination is allowed
+  allowedSameEntityClassesOnly: true,
+  asymmetrical: true,
+  multiple: true,
+  cloudType: false,
+  treeType: true,
+  attributes: [],
+```
+
+
+**example**
+```
+[
+  {type: RelationType.Holonym, entityIds: ["gate of a religious house", "religious house"]},
+]
+```
+
+## III-13 Implication
+> Implication (aka entailment, but I take the liberty of choosing a more general-usage word) means that an action implies another. E.g., A "entered" (a space) also implies "was moving", and "was drunk" implies "was (previously) drinking alcohol". It is essentially there to enrich data with implied DDB2 relations (BTW at elvl4).
+
+
+**rules**
+```
+  allowedEntitiesPattern: [[EntityClass.Action, EntityClass.Action]], // any combination is allowed
+  allowedSameEntityClassesOnly: true,
+  asymmetrical: true,
+  multiple: true,
+  cloudType: false,
+  treeType: true,
+  attributes: [],
+```
+
+
+**example**
+```
+[
+  {type: RelationType.Implication, entityIds: ["entered", "moved"]},
+  {type: RelationType.Implication, entityIds: ["was drunk", "was drinking (before)"]},
 ]
 ```
 
