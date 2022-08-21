@@ -275,7 +275,7 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 
 **rules**
 ```
-  allowedEntitiesPattern: [[EntityClass.Concept, EntityClass.Concept]], // any combination is allowed
+  allowedEntitiesPattern: [[EntityClass.Concept, EntityClass.Concept]],
   allowedSameEntityClassesOnly: true,
   asymmetrical: true,
   multiple: true,
@@ -298,7 +298,7 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 
 **rules**
 ```
-  allowedEntitiesPattern: [[EntityClass.Action, EntityClass.Action]], // any combination is allowed
+  allowedEntitiesPattern: [[EntityClass.Action, EntityClass.Action]],
   allowedSameEntityClassesOnly: true,
   asymmetrical: true,
   multiple: true,
