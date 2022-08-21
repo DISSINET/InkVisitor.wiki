@@ -25,7 +25,7 @@ e.g.: prop={state ? true : false}
 
 ### Rendering components outside of main render function
 
-- All functions for rendering must be wrapped to useCallback with particular dependencies! 
+- All functions for rendering outside of official render() fn must be wrapped to useCallback with particular [dependencies] 
 Otherwise it re-renders on every props from parent change
 
 ### Cleaning imports and loggers
