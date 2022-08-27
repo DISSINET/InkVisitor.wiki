@@ -1,7 +1,6 @@
 ## Git issue life cycle
 
-* name branches by issue title
-* Link pull request to issue by: Close #{issue-id}
+* ideally create branches from issues when possible, everything is than already linked
 * Squash and merge PR - all changes connected to issue in one commit
 
 ## Code style
