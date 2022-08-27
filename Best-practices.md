@@ -1,6 +1,6 @@
 ## Git issue life cycle
 
-* ideally create branches from issues when possible, everything is than already linked
+* create branches from issues when possible, everything is than already linked
 * Squash and merge PR - all changes connected to issue in one commit
 
 ## Code style
