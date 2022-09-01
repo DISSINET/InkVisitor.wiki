@@ -329,9 +329,9 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 
 **In-Statement "Relations"** (actant classifications and identifications)
 * [x] Updated IStatement model + BE implementation
-* [ ] Updated IResponseStatement model (just add entityIds) + BE implementation
+* [x] Updated IResponseStatement model (just add entityIds) + BE implementation
   - [#1183](https://github.com/DISSINET/InkVisitor/issues/1183)
-* [ ] GUI design + implementation
+* [x] GUI design + implementation
   - [#1184](https://github.com/DISSINET/InkVisitor/issues/1184)
 
 
