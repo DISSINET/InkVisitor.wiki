@@ -322,38 +322,34 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 **"Pure" Entity Relations**
 * [x] models in shared/types/relations.ts
 * [x] API endpoints
-* [ ] BE implementation
+* [x] BE implementation
   - [#1186](https://github.com/DISSINET/InkVisitor/issues/1186)
-* [ ] GUI design and implementation in Detail
-
+* [ ] GUI design for relation handling in Detail [1218](https://github.com/DISSINET/InkVisitor/issues/1218)
+* [ ] GUI implementation [#1219](https://github.com/DISSINET/InkVisitor/issues/1219)
 
 **In-Statement "Relations"** (actant classifications and identifications)
 * [x] Updated IStatement model + BE implementation
-* [x] Updated IResponseStatement model (just add entityIds) + BE implementation
-  - [#1183](https://github.com/DISSINET/InkVisitor/issues/1183)
-* [x] GUI design + implementation
-  - [#1184](https://github.com/DISSINET/InkVisitor/issues/1184)
+* [x] Updated IResponseStatement model (just add entityIds) + BE implementation [#1183](https://github.com/DISSINET/InkVisitor/issues/1183)
+* [x] GUI design + implementation [#1184](https://github.com/DISSINET/InkVisitor/issues/1184)
 
 
 **In-Statement "Relations" for Details**
 * [x] Extended IResponseDetail model
-* [ ] BE implementation
-* [ ] GUI design Used in in-statement relations in Detail
-* [ ] Implementation
+* [x] BE implementation
+* [ ] GUI design Used in in-statement relations in Detail [#1216](https://github.com/DISSINET/InkVisitor/issues/1216)
+* [ ] Implementation [#1215](https://github.com/DISSINET/InkVisitor/issues/1215) 
 
 
 **EntityTag Tooltip info**
 * [x] IResponseTagInfo model
-* [ ] BE implementation
-  - [#1185](https://github.com/DISSINET/InkVisitor/issues/1185)
+* [x] BE implementation [#1185](https://github.com/DISSINET/InkVisitor/issues/1185)
 * [ ] API endpoint
-* [ ] GUI design
-  - [#1182](https://github.com/DISSINET/InkVisitor/issues/1182)
+* [ ] GUI design [#1182](https://github.com/DISSINET/InkVisitor/issues/1182)
 * [ ] GUI implementation - new query for the component
 
 
 **Parsing (@tom)**
-
+* [ ] Prepare testing dataset [#](https://github.com/DISSINET/InkVisitor/issues/1217)
 
 **Later**
 * [ ] Validate relations based on the RelationRule dictionaries
