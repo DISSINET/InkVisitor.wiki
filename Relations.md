@@ -1,57 +1,16 @@
-# Information
+# I Information
 This page summarizes the work and discussions on Semantic Relations from the technological and implementation perspective:
 
 
-# Links
+# II Links
 - [Miro board](https://static.miro-apps.com/gmeet/#/board?mtt=783dsc4jmniv&meet_origin=&boardId=uXjVPfVqptI%3D&boardAccessToken=udvZPG8dlNxF5ezmrxbo3VuhrWQfNDei)
 - [White paper](https://docs.google.com/document/d/1cqr-kIF_W6voea7RHjf1vFv-BRKRdcFIiqDLLfjK7BE/edit#heading=h.5tgjeuq4fllf)
 - [Data model diagram](https://app.diagrams.net/#G1bKvqEKr6JzPWryVg-vYudQy_4KvuzHS9)
 
 
-# Roadmap
-
-**"Pure" Entity Relations**
-* [x] models in shared/types/relations.ts
-* [x] API endpoints
-* [x] BE implementation [#1186](https://github.com/DISSINET/InkVisitor/issues/1186)
-* [ ] GUI design for relation handling in Detail [1218](https://github.com/DISSINET/InkVisitor/issues/1218)
-* [ ] GUI implementation [#1219](https://github.com/DISSINET/InkVisitor/issues/1219)
-
-**In-Statement "Relations"** (actant classifications and identifications)
-* [x] Updated IStatement model + BE implementation
-* [x] Updated IResponseStatement model (just add entityIds) + BE implementation [#1183](https://github.com/DISSINET/InkVisitor/issues/1183)
-* [x] GUI design + implementation [#1184](https://github.com/DISSINET/InkVisitor/issues/1184)
-
-
-**In-Statement "Relations" for Details**
-* [x] Extended IResponseDetail model
-* [x] BE implementation
-* [ ] GUI design Used in in-statement relations in Detail [#1216](https://github.com/DISSINET/InkVisitor/issues/1216)
-* [ ] Implementation [#1215](https://github.com/DISSINET/InkVisitor/issues/1215) 
-
-
-**EntityTag Tooltip info**
-* [x] IResponseTagInfo model
-* [x] BE implementation [#1185](https://github.com/DISSINET/InkVisitor/issues/1185)
-* [ ] API endpoint
-* [ ] GUI design [#1182](https://github.com/DISSINET/InkVisitor/issues/1182)
-* [ ] GUI implementation - new query for the component
-
-
-**Parsing (@tom)**
-* [ ] Prepare testing dataset [#1217](https://github.com/DISSINET/InkVisitor/issues/1217)
-* [ ] Create endpoint responses for the testing dataset
-
-**Later**
-* [ ] Validate relations based on the RelationRule dictionaries
-* [ ] Apply relations to the template system
-* [ ] Test relations in GUI
-
-
-
 # III Relation models
 
-## 1 SuperClass
+## III-1 SuperClass
 
 **rules**
   ```
@@ -82,7 +41,7 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 ```
 
 
-## 2 SuperordinateLocation
+## III-2 SuperordinateLocation
 
 **rules**
 ```
@@ -105,7 +64,7 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 ]
 ```
 
-## 3 Synonym
+## III-3 Synonym
 
 **rules**
 ```
@@ -125,7 +84,7 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 ]
 ```
 
-## 4 Antonym
+## III-4 Antonym
 
 **rules**
 ```
@@ -149,7 +108,7 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 ]
 ```
 
-## 5 Troponym
+## III-5 Troponym
 
 **rules**
 ```
@@ -169,7 +128,7 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 ]
 ```
 
-## 6 PropertyReciprocal
+## III-6 PropertyReciprocal
 
 **rules**
 ```
@@ -189,7 +148,7 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 ]
 ```
 
-## 7 SubjectActantReciprocal
+## III-7 SubjectActantReciprocal
 
 **rules**
 ```
@@ -209,7 +168,7 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 ]
 ```
 
-## 8 ActionEventEquivalent
+## III-8 ActionEventEquivalent
 
 **rules**
 ```
@@ -231,7 +190,7 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 ]
 ```
 
-## 9 Related
+## III-9 Related
 
 **rules**
 ```
@@ -254,7 +213,7 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 ]
 ```
 
-## 10 Classification
+## III-10 Classification
 
 **rules**
 ```
@@ -285,7 +244,7 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 ]
 ```
 
-## 11 Identification
+## III-11 Identification
 
 **rules**
 ```
@@ -308,7 +267,7 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 ]
 ```
 
-## 12 Holonym
+## III-12 Holonym
 
 > Holonymy is part -> whole relation. It is needed e.g. to study places (real-life example on gates of a religious house in [this article](https://docs.google.com/document/d/1yQl3y9PBqPF9xOhyiwFkxebxPh9eL-4XjiehDy-o6zU/edit#)): e.g. an interrogation happens at the gate of a religious house. Here, of course, it is not enough to know that this happened at a C gate; we also need to maintain the relation to the C "religious house" (i.e. we need to know that this L gate was a gate of a religious house). This relation if of course is not one of superclass: the C "gate of a religious house" is not an instance of a religious house (hypernymy aka superclass), but a part of one (holonymy).
 > Solution: this Location "gate of Sant'Eustorgio convent in Milan" has the class C "gate of a religious house", and this C "gate of a religious house" has the holonym C religious house.
@@ -333,7 +292,7 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 ]
 ```
 
-## 13 Implication
+## III-13 Implication
 > Implication (aka entailment, but I take the liberty of choosing a more general-usage word) means that an action implies another. E.g., A "entered" (a space) also implies "was moving", and "was drunk" implies "was (previously) drinking alcohol". It is essentially there to enrich data with implied DDB2 relations (BTW at elvl4).
 
 
@@ -357,4 +316,48 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 ]
 ```
 
+
+# IV Roadmap
+
+**"Pure" Entity Relations**
+* [x] models in shared/types/relations.ts
+* [x] API endpoints
+* [x] BE implementation
+  - [#1186](https://github.com/DISSINET/InkVisitor/issues/1186)
+* [ ] GUI design and implementation in Detail
+
+
+**In-Statement "Relations"** (actant classifications and identifications)
+* [x] Updated IStatement model + BE implementation
+* [x] Updated IResponseStatement model (just add entityIds) + BE implementation
+  - [#1183](https://github.com/DISSINET/InkVisitor/issues/1183)
+* [x] GUI design + implementation
+  - [#1184](https://github.com/DISSINET/InkVisitor/issues/1184)
+
+
+**In-Statement "Relations" for Details**
+* [x] Extended IResponseDetail model
+* [x] BE implementation
+* [ ] GUI design Used in in-statement relations in Detail
+* [ ] Implementation
+
+
+**EntityTag Tooltip info**
+* [x] IResponseTagInfo model
+* [ ] BE implementation
+  - [#1185](https://github.com/DISSINET/InkVisitor/issues/1185)
+  - [#1209](https://github.com/DISSINET/InkVisitor/issues/1209)
+* [ ] API endpoint
+* [ ] GUI design
+  - [#1182](https://github.com/DISSINET/InkVisitor/issues/1182)
+* [ ] GUI implementation - new query for the component
+
+
+**Parsing (@tom)**
+
+
+**Later**
+* [ ] Validate relations based on the RelationRule dictionaries
+* [ ] Apply relations to the template system
+* [ ] Test relations in GUI
 
