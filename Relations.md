@@ -148,7 +148,7 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 ]
 ```
 
-## III-7 SubjectActantReciprocal
+## III-7 SubjectActant1Reciprocal
 
 **rules**
 ```
@@ -164,7 +164,7 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 **example**
 ```
 [
-  {type: RelationType.SubjectActantReciprocal, entityIds: ["talk", "listen"]},
+  {type: RelationType.SubjectActant1Reciprocal, entityIds: ["talk", "listen"]},
 ]
 ```
 
