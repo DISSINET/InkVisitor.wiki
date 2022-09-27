@@ -109,6 +109,9 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 ```
 
 ## III-5 Troponym
+A verb that indicates more precisely the manner of doing something by replacing a verb of a more generalized meaning. E.g, ‘Stroll’ is a troponym of ‘walk’, since it involves a slow and relaxed sort of walking.
+
+
 
 **rules**
 ```
