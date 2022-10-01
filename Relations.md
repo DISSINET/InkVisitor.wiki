@@ -15,10 +15,10 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 **rules**
   ```
   allowedEntitiesPattern: [
-    [EntityClass.Action, EntityClass.Action],
-    [EntityClass.Concept, EntityClass.Concept],
+    [EntityEnums.Class.Action, EntityEnums.Class.Action],
+    [EntityEnums.Class.Concept, EntityEnums.Class.Concept],
   ],
-  allowedSameEntityClassesOnly: true,
+  allowedSameEntityEnums.ClassesOnly: true,
   asymmetrical: true,
   multiple: true,
   cloudType: false,
@@ -45,8 +45,8 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 
 **rules**
 ```
-  allowedEntitiesPattern: [[EntityClass.Location, EntityClass.Location]],
-  allowedSameEntityClassesOnly: true,
+  allowedEntitiesPattern: [[EntityEnums.Class.Location, EntityEnums.Class.Location]],
+  allowedSameEntityEnums.ClassesOnly: true,
   asymmetrical: true,
   multiple: true,
   cloudType: false,
@@ -68,8 +68,8 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 
 **rules**
 ```
-  allowedEntitiesPattern: [[EntityClass.Action], [EntityClass.Concept]],
-  allowedSameEntityClassesOnly: false,
+  allowedEntitiesPattern: [[EntityEnums.Class.Action], [EntityEnums.Class.Concept]],
+  allowedSameEntityEnums.ClassesOnly: false,
   asymmetrical: false,
   multiple: false,
   cloudType: true,
@@ -89,10 +89,10 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 **rules**
 ```
   allowedEntitiesPattern: [
-    [EntityClass.Action, EntityClass.Action],
-    [EntityClass.Concept, EntityClass.Concept],
+    [EntityEnums.Class.Action, EntityEnums.Class.Action],
+    [EntityEnums.Class.Concept, EntityEnums.Class.Concept],
   ],
-  allowedSameEntityClassesOnly: true,
+  allowedSameEntityEnums.ClassesOnly: true,
   asymmetrical: false,
   multiple: true,
   cloudType: false,
@@ -109,14 +109,15 @@ This page summarizes the work and discussions on Semantic Relations from the tec
 ```
 
 ## III-5 Troponym
+### PROBABLY DEPRECATED
 A verb that indicates more precisely the manner of doing something by replacing a verb of a more generalized meaning. E.g, ‘Stroll’ is a troponym of ‘walk’, since it involves a slow and relaxed sort of walking.
 
 
 
 **rules**
 ```
-  allowedEntitiesPattern: [[EntityClass.Action]],
-  allowedSameEntityClassesOnly: true,
+  allowedEntitiesPattern: [[EntityEnums.Class.Action]],
+  allowedSameEntityEnums.ClassesOnly: true,
   asymmetrical: false,
   multiple: false,
   cloudType: true,
@@ -135,8 +136,8 @@ A verb that indicates more precisely the manner of doing something by replacing 
 
 **rules**
 ```
-  allowedEntitiesPattern: [[EntityClass.Concept, EntityClass.Concept]],
-  allowedSameEntityClassesOnly: true,
+  allowedEntitiesPattern: [[EntityEnums.Class.Concept, EntityEnums.Class.Concept]],
+  allowedSameEntityEnums.ClassesOnly: true,
   asymmetrical: false,
   multiple: false,
   cloudType: false,
@@ -155,8 +156,8 @@ A verb that indicates more precisely the manner of doing something by replacing 
 
 **rules**
 ```
-  allowedEntitiesPattern: [[EntityClass.Action, EntityClass.Action]],
-  allowedSameEntityClassesOnly: true,
+  allowedEntitiesPattern: [[EntityEnums.Class.Action, EntityEnums.Class.Action]],
+  allowedSameEntityEnums.ClassesOnly: true,
   asymmetrical: false,
   multiple: false,
   cloudType: false,
@@ -176,10 +177,9 @@ A verb that indicates more precisely the manner of doing something by replacing 
 **rules**
 ```
   allowedEntitiesPattern: [
-    [EntityClass.Action, EntityClass.Concept],
-    [EntityClass.Concept, EntityClass.Action],
+    [EntityEnums.Class.Action, EntityEnums.Class.Concept],
   ],
-  allowedSameEntityClassesOnly: false,
+  allowedSameEntityEnums.ClassesOnly: false,
   asymmetrical: false,
   multiple: false,
   cloudType: false,
@@ -198,7 +198,7 @@ A verb that indicates more precisely the manner of doing something by replacing 
 **rules**
 ```
   allowedEntitiesPattern: [], // any combination is allowed
-  allowedSameEntityClassesOnly: false,
+  allowedSameEntityEnums.ClassesOnly: false,
   asymmetrical: false,
   multiple: true,
   cloudType: false,
@@ -221,16 +221,17 @@ A verb that indicates more precisely the manner of doing something by replacing 
 **rules**
 ```
   allowedEntitiesPattern: [
-    [EntityClass.Person, EntityClass.Concept],
-    [EntityClass.Location, EntityClass.Concept],
-    [EntityClass.Object, EntityClass.Concept],
-    [EntityClass.Group, EntityClass.Concept],
-    [EntityClass.Event, EntityClass.Concept],
-    [EntityClass.Statement, EntityClass.Concept],
-    [EntityClass.Territory, EntityClass.Concept],
-    [EntityClass.Resource, EntityClass.Concept],
+    [EntityEnums.Class.Person, EntityEnums.Class.Concept],
+    [EntityEnums.Class.Location, EntityEnums.Class.Concept],
+    [EntityEnums.Class.Object, EntityEnums.Class.Concept],
+    [EntityEnums.Class.Group, EntityEnums.Class.Concept],
+    [EntityEnums.Class.Being, EntityEnums.Class.Concept],
+    [EntityEnums.Class.Event, EntityEnums.Class.Concept],
+    [EntityEnums.Class.Statement, EntityEnums.Class.Concept],
+    [EntityEnums.Class.Territory, EntityEnums.Class.Concept],
+    [EntityEnums.Class.Resource, EntityEnums.Class.Concept],
   ],
-  allowedSameEntityClassesOnly: false,
+  allowedSameEntityEnums.ClassesOnly: false,
   asymmetrical: true,
   multiple: true,
   cloudType: false,
@@ -252,7 +253,7 @@ A verb that indicates more precisely the manner of doing something by replacing 
 **rules**
 ```
   allowedEntitiesPattern: [], // any combination is allowed
-  allowedSameEntityClassesOnly: false,
+  allowedSameEntityEnums.ClassesOnly: false,
   asymmetrical: false,
   multiple: true,
   cloudType: true,
@@ -278,8 +279,8 @@ A verb that indicates more precisely the manner of doing something by replacing 
 
 **rules**
 ```
-  allowedEntitiesPattern: [[EntityClass.Concept, EntityClass.Concept]],
-  allowedSameEntityClassesOnly: true,
+  allowedEntitiesPattern: [[EntityEnums.Class.Concept, EntityEnums.Class.Concept]],
+  allowedSameEntityEnums.ClassesOnly: true,
   asymmetrical: true,
   multiple: true,
   cloudType: false,
@@ -301,8 +302,8 @@ A verb that indicates more precisely the manner of doing something by replacing 
 
 **rules**
 ```
-  allowedEntitiesPattern: [[EntityClass.Action, EntityClass.Action]],
-  allowedSameEntityClassesOnly: true,
+  allowedEntitiesPattern: [[EntityEnums.Class.Action, EntityEnums.Class.Action]],
+  allowedSameEntityEnums.ClassesOnly: true,
   asymmetrical: true,
   multiple: true,
   cloudType: false,
@@ -327,7 +328,7 @@ A verb that indicates more precisely the manner of doing something by replacing 
 * [x] API endpoints
 * [x] BE implementation
   - [#1186](https://github.com/DISSINET/InkVisitor/issues/1186)
-* [ ] GUI design and implementation in Detail
+* [x] GUI design and implementation in Detail
 
 
 **In-Statement "Relations"** (actant classifications and identifications)
@@ -341,19 +342,22 @@ A verb that indicates more precisely the manner of doing something by replacing 
 **In-Statement "Relations" for Details**
 * [x] Extended IResponseDetail model
 * [x] BE implementation
-* [ ] GUI design Used in in-statement relations in Detail
-* [ ] Implementation
+* [x] GUI design Used in in-statement relations in Detail
+* [x] Implementation
+* [ ] Design Extended Relation section for Entity Detail 
+  - [#1263] https://github.com/DISSINET/InkVisitor/issues/1263
 
 
 **EntityTag Tooltip info**
 * [x] IResponseTagInfo model
-* [ ] BE implementation
+* [x] BE implementation
   - [#1185](https://github.com/DISSINET/InkVisitor/issues/1185)
   - [#1209](https://github.com/DISSINET/InkVisitor/issues/1209)
-* [ ] API endpoint
-* [ ] GUI design
+* [x] API endpoint
+* [x] GUI design
   - [#1182](https://github.com/DISSINET/InkVisitor/issues/1182)
 * [ ] GUI implementation - new query for the component
+  - [##1259](https://github.com/DISSINET/InkVisitor/issues/1259)
 
 
 **Parsing (@tom)**
