@@ -320,8 +320,21 @@ A verb that indicates more precisely the manner of doing something by replacing 
 ]
 ```
 
+# IV FE Implementation
 
-# IV Roadmap
+* Order of relations is preserved in packages/shared/enums/relations.ts
+
+const EntityDetailTypes -> order and content of relations in detail
+const TooltipTypes -> Order and content of relations in tooltip
+
+* Relations on FE are generated and set up by conditions in packages/shared/types/relation.ts
+
+Conditions are processed in this order to distinguish FE behavior:
+1. is cloudType
+2. is treeType
+3. is multiple
+
+# V Roadmap
 
 **"Pure" Entity Relations**
 * [x] models in shared/types/relations.ts
