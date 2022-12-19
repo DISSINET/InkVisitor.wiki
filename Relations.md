@@ -331,8 +331,8 @@ Conditions are processed in this order to distinguish FE behavior:
 
 * Order of relations is preserved in packages/shared/enums/relations.ts
 
-`const EntityDetailTypes` -> order and content of relations in detail\
-`const TooltipTypes` -> Order and content of relations in tooltip
+`const EntityDetailTypes` -> order and what relations are shown in detail\
+`const TooltipTypes` -> order and what relations are shown in tooltip
 
 # V Roadmap
 
