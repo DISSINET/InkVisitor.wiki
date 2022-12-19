@@ -325,7 +325,7 @@ A verb that indicates more precisely the manner of doing something by replacing 
 * Order of relations is preserved in packages/shared/enums/relations.ts
 
 `const EntityDetailTypes` -> order and content of relations in detail\
-`const TooltipTypes` -> Order and content of relations in tooltip\
+`const TooltipTypes` -> Order and content of relations in tooltip
 
 * Relations on FE are generated and set up by conditions in packages/shared/types/relation.ts
 
