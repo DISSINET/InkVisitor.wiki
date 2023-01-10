@@ -323,7 +323,7 @@ A verb that indicates more precisely the manner of doing something by replacing 
 # IV FE Implementation
 
 Relations on FE are generated and set up by attributes in packages/shared/types/relation.ts\
-Conditions are processed in this order:
+Conditions to choose UI type are processed in this order:
 1. is cloudType
 2. is treeType
 3. is multiple
@@ -332,6 +332,20 @@ Order of relations is preserved in packages/shared/enums/relations.ts
 
 `const EntityDetailTypes` -> order and what relations are shown in detail\
 `const TooltipTypes` -> order and what relations are shown in tooltip
+
+### Conditions for choosing suggester entityClasses based on `relationRule.allowedEntitiesPattern`:
+
+**isEmpty** -> all entities are allowed (e.g. Type.Related)
+
+**notEmpty** -> 
+1) isCloudType
+allowedSameEntityClassesOnly ? current entity.class | allowedEntitiesPattern (collect all)
+
+2) symmetrical
+-> Finds allowedEntitiesPattern(s) with current EntityClass on the left and returns the right side of this pair.
+
+3) asymmetrical
+-> Finds allowedEntitiesPattern(s) with current EntityClass on the left and returns the right side of this pair.
 
 # V Roadmap
 
