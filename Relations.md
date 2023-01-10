@@ -333,17 +333,25 @@ Order of relations is preserved in packages/shared/enums/relations.ts
 `const EntityDetailTypes` -> order and what relations are shown in detail\
 `const TooltipTypes` -> order and what relations are shown in tooltip
 
-### Conditions for choosing suggester entityClasses based on `relationRule.allowedEntitiesPattern`:
+### Conditions for choosing entityClasses for suggester:
 
+`relationRule.allowedEntitiesPattern`:\
 **isEmpty** -> all entities are allowed (e.g. Type.Related)
 
 **notEmpty** -> 
-1) isCloudType
+1. isCloudType
 allowedSameEntityClassesOnly ? current entity.class | allowedEntitiesPattern (collect all)
 
-2) ...rest
+2. ...rest
 -> Finds allowedEntitiesPattern(s) with current EntityClass on the left and returns the right side of this pair.\
 (symmetrical patterns only have same classes as the 2nd in pair)
+
+### Conditions for filtering relations for detail:
+
+Rule is selected to detail when allowedEntitiesPattern:
+1. isEmpty
+2. some of the pairs has current entity on the 1st position\
+(inverse logic for inversions - current entity on 2nd position)
 
 # V Roadmap
 
