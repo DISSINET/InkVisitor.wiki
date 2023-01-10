@@ -341,11 +341,9 @@ Order of relations is preserved in packages/shared/enums/relations.ts
 1) isCloudType
 allowedSameEntityClassesOnly ? current entity.class | allowedEntitiesPattern (collect all)
 
-2) symmetrical
--> Finds allowedEntitiesPattern(s) with current EntityClass on the left and returns the right side of this pair.
-
-3) asymmetrical
--> Finds allowedEntitiesPattern(s) with current EntityClass on the left and returns the right side of this pair.
+2) ...rest
+-> Finds allowedEntitiesPattern(s) with current EntityClass on the left and returns the right side of this pair.\
+(symmetrical patterns only have same classes as the 2nd in pair)
 
 # V Roadmap
 
