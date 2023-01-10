@@ -338,7 +338,7 @@ Order of relations is preserved in packages/shared/enums/relations.ts
 `relationRule.allowedEntitiesPattern`:\
 **isEmpty** -> all entities are allowed (e.g. Type.Related)
 
-**notEmpty** -> 
+**nonEmpty** -> 
 1. isCloudType
 allowedSameEntityClassesOnly ? current entity.class | allowedEntitiesPattern (collect all)
 
