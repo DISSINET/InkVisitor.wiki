@@ -346,7 +346,7 @@ allowedSameEntityClassesOnly ? current entity.class | allowedEntitiesPattern (co
 -> Finds allowedEntitiesPattern(s) with current EntityClass on the left and returns the right side of this pair.\
 (symmetrical patterns only have same classes as the 2nd in pair)
 
-### Conditions for filtering relations for detail:
+### Conditions for filtering relations in detail:
 
 Rule is selected to detail when allowedEntitiesPattern:
 1. isEmpty
