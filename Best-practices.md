@@ -32,3 +32,9 @@ Otherwise it re-renders on every props from parent change
 Don't forget to clean up imports and loggers after your work!\
 To clean up unused imports use shortcut: `alt+shift+o`
 
+### theme inside component
+
+If you want the theme to work properly also with dark mode outside of styled components, use themeContext: 
+<code>const themeContext = useContext(ThemeContext)</code>
+<code>themeContext.color.gray</code>
+
