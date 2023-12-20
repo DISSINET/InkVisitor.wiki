@@ -34,7 +34,7 @@ To clean up unused imports use shortcut: `alt+shift+o`
 
 ### theme inside component
 
-If you want the theme to work properly also with dark mode outside of styled components, use themeContext: 
-<code>const themeContext = useContext(ThemeContext)</code>
-<code>themeContext.color.gray</code>
+If you want the theme to work properly also with dark mode outside of styled components, use themeContext:\
+<code>const themeContext = useContext(ThemeContext)</code>\
+<code>themeContext.color.gray</code>\
 
