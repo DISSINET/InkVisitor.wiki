@@ -10,6 +10,7 @@
 We use themeContext for the theme to work properly (also with dark mode) outside of styled components:\
 <code>const themeContext = useContext(ThemeContext)</code>\
 <code>themeContext.color.grey</code>
+
 Readability is one of the most important concepts so we don't have to use comments and it's easier to develop and fix things.
 
 ### Handling boolean props in components
